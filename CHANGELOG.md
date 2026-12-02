@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/DewXIT/nitro-ui-clipboard/compare/v0.1.1...v0.1.2) (2026-12-02)
+
+
+### 📚 Documentation
+
+* refresh the README badges ([f957b68](https://github.com/DewXIT/nitro-ui-clipboard/commit/f957b681a813ab6cd01f2ac4019aeb316c109f56))
+
 ## [0.1.1](https://github.com/DewXIT/nitro-ui-clipboard/compare/v0.1.0...v0.1.1) (2026-12-02)
 
 

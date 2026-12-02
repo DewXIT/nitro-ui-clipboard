@@ -1,0 +1,64 @@
+{
+  "name": "nitro-ui-clipboard",
+  "version": "0.0.0",
+  "description": "Read, write and clear the system clipboard in NitroUI apps on iOS and Android.",
+  "keywords": [
+    "nitro-ui",
+    "nitroui",
+    "nitro",
+    "nitro-modules",
+    "clipboard",
+    "pasteboard",
+    "copy-paste",
+    "ios",
+    "android"
+  ],
+  "homepage": "https://github.com/DewXIT/nitro-ui-clipboard#readme",
+  "bugs": {
+    "url": "https://github.com/DewXIT/nitro-ui-clipboard/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DewXIT/nitro-ui-clipboard.git",
+    "directory": "package"
+  },
+  "license": "MIT",
+  "author": "DewXIT Marcin Falkowski",
+  "type": "module",
+  "module": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "imports": {
+    "#nitro/*": "./nitrogen/generated/shared/javascript/*.cjs"
+  },
+  "files": [
+    "src",
+    "ios",
+    "android",
+    "nitro.json",
+    "Package.swift",
+    "README.md",
+    "LICENSE"
+  ],
+  "nitroUI": {
+    "android": {
+      "activityInitializer": "com.margelo.nitro.nitrouilibs.clipboard.ClipboardContext"
+    }
+  },
+  "peerDependencies": {
+    "nitro-core": ">=1.0.0-alpha.0 <2.0.0"
+  },
+  "scripts": {
+    "specs": "nitrogen . --out nitrogen/generated",
+    "typecheck": "tsc --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

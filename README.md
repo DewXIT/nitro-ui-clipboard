@@ -1,0 +1,61 @@
+# nitro-ui-clipboard
+
+[![npm](https://img.shields.io/npm/v/nitro-ui-clipboard)](https://www.npmjs.com/package/nitro-ui-clipboard)
+[![CI](https://github.com/DewXIT/nitro-ui-clipboard/actions/workflows/ci.yml/badge.svg)](https://github.com/DewXIT/nitro-ui-clipboard/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/nitro-ui-clipboard)](LICENSE)
+
+Read and write the system clipboard in [NitroUI](https://github.com/margelo/nitro-ui) apps on iOS and Android.
+
+## Install
+
+```sh
+bun add nitro-ui-clipboard
+bun run nitro-ui prepare
+```
+
+Then rebuild the native app.
+
+## Use
+
+```tsx
+import { Clipboard } from 'nitro-ui-clipboard'
+
+Clipboard.setString('Hello')
+Clipboard.setString(code, { sensitive: true }) // passwords, one-time codes
+
+if (Clipboard.hasString()) {
+  const text = await Clipboard.getString() // string | undefined
+}
+
+Clipboard.clear()
+```
+
+## Platform behavior
+
+- **Paste prompt (iOS 16+):** `getString()` may make the system ask the user to allow pasting. `hasString()` never shows the prompt, so use it to decide whether to show a Paste button.
+- **`sensitive`:** Android 13+ hides the text from the clipboard preview. iOS keeps it off Universal Clipboard (`localOnly`).
+- **Android 10+:** an app can read the clipboard only while it is in the foreground.
+- **Android 13+:** the system shows its own confirmation after a copy.
+
+## Platform status
+
+| Android | iOS |
+| --- | --- |
+| ✅ verified on an emulator | ⏳ sources not compiled yet; NitroUI needs Xcode 27 |
+
+## Compatibility
+
+- NitroUI SDK `0.2.x` with `nitro-core` `1.0.0-alpha` (Nitro v1, `bare` environment). `nitro-core` is a peer dependency, so the library follows the SDK version your app uses.
+- Not for React Native: React Native apps use `react-native-nitro-modules` 0.x, a different Nitro line.
+
+## Related
+
+More NitroUI modules from DewXIT: [`nitro-ui-haptics`](https://github.com/DewXIT/nitro-ui-haptics) · [`nitro-ui-share`](https://github.com/DewXIT/nitro-ui-share).
+
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](https://github.com/DewXIT/nitro-ui-clipboard/blob/main/CONTRIBUTING.md). A test app that calls every API lives in [`example/`](https://github.com/DewXIT/nitro-ui-clipboard/tree/main/example).
+
+## License
+
+[MIT](LICENSE) © DewXIT Marcin Falkowski

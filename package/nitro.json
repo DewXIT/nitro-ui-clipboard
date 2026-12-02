@@ -1,0 +1,23 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": [
+    "nitrouilibs",
+    "clipboard"
+  ],
+  "apple": {
+    "moduleName": "NitroClipboard"
+  },
+  "android": {
+    "namespace": [
+      "nitrouilibs",
+      "clipboard"
+    ],
+    "cxxLibName": "NitroClipboard"
+  },
+  "ignorePaths": [
+    "**/node_modules",
+    "**/.build",
+    "**/.swiftpm"
+  ]
+}

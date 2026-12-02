@@ -19,7 +19,7 @@ final class HybridClipboard: HybridClipboardSpec {
     let promise: any Promise<String?> = .pending()
     // Reading can show the paste prompt, so the result arrives asynchronously.
     DispatchQueue.main.async {
-      promise.resolve(UIPasteboard.general.string)
+      promise.resolve(result: UIPasteboard.general.string)
     }
     return promise
   }

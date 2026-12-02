@@ -34,13 +34,12 @@ Clipboard.clear()
 
 - **Paste prompt (iOS 16+):** `getString()` may make the system ask the user to allow pasting. `hasString()` never shows the prompt, so use it to decide whether to show a Paste button.
 - **`sensitive`:** Android 13+ hides the text from the clipboard preview. iOS keeps it off Universal Clipboard (`localOnly`).
-- **Android 10+:** an app can read the clipboard only while it is in the foreground.
+- **Android 10+:** the clipboard is read while the app is in the foreground.
 - **Android 13+:** the system shows its own confirmation after a copy.
 
 ## Compatibility
 
 - NitroUI SDK `0.2.x` with `nitro-core` `1.0.0-alpha` (Nitro v1, `bare` environment). `nitro-core` is a peer dependency, so the library follows the SDK version your app uses.
-- Not for React Native: React Native apps use `react-native-nitro-modules` 0.x, a different Nitro line.
 
 ## Related
 

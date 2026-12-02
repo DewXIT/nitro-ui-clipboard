@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1](https://github.com/DewXIT/nitro-ui-clipboard/compare/v0.1.0...v0.1.1) (2026-12-02)
+
+
+### 📚 Documentation
+
+* smoother demo recordings ([d2d71d8](https://github.com/DewXIT/nitro-ui-clipboard/commit/d2d71d88e54bdf4ed656df78068c5e6c4f748262))
+* tidy the Markdown files ([bb5d3a8](https://github.com/DewXIT/nitro-ui-clipboard/commit/bb5d3a83ff91ca8a11f69fc9fe0ce9644ab2f3f2))
+
 ## 0.1.0 (2026-12-02)
 
 

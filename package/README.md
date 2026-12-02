@@ -37,12 +37,6 @@ Clipboard.clear()
 - **Android 10+:** an app can read the clipboard only while it is in the foreground.
 - **Android 13+:** the system shows its own confirmation after a copy.
 
-## Platform status
-
-| Android | iOS |
-| --- | --- |
-| ✅ verified on an emulator | ⏳ sources not compiled yet; NitroUI needs Xcode 27 |
-
 ## Compatibility
 
 - NitroUI SDK `0.2.x` with `nitro-core` `1.0.0-alpha` (Nitro v1, `bare` environment). `nitro-core` is a peer dependency, so the library follows the SDK version your app uses.

@@ -1,6 +1,6 @@
 {
   "name": "nitro-ui-clipboard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read, write and clear the system clipboard in NitroUI apps on iOS and Android.",
   "keywords": [
     "nitro-ui",

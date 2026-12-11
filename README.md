@@ -54,7 +54,7 @@ Clipboard.clear()
 
 ## Related
 
-More NitroUI modules from DewXIT: [`nitro-ui-haptics`](https://github.com/DewXIT/nitro-ui-haptics) · [`nitro-ui-share`](https://github.com/DewXIT/nitro-ui-share).
+More NitroUI modules from [DewXIT](https://dewxit.com): [`nitro-ui-haptics`](https://github.com/DewXIT/nitro-ui-haptics) · [`nitro-ui-share`](https://github.com/DewXIT/nitro-ui-share).
 
 ## Contributing
 
@@ -62,4 +62,4 @@ Bug reports and pull requests are welcome. See [CONTRIBUTING.md](https://github.
 
 ## License
 
-[MIT](LICENSE) © DewXIT Marcin Falkowski
+[MIT](LICENSE) © [DewXIT](https://dewxit.com) Marcin Falkowski

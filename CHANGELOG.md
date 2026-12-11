@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/DewXIT/nitro-ui-clipboard/compare/v0.1.1...v0.1.2) (2026-12-11)
+
+
+### 📚 Documentation
+
+* link DewXIT to dewxit.com ([f0fdeac](https://github.com/DewXIT/nitro-ui-clipboard/commit/f0fdeac94cc8653523c97f3431fe262e71b56fa6))
+
 ## [0.1.1](https://github.com/DewXIT/nitro-ui-clipboard/compare/v0.1.0...v0.1.1) (2026-12-02)
 
 
